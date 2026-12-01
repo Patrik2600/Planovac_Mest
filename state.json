@@ -1,5 +1,5 @@
 {
- "_savedAt": "2026-11-23T09:14:51.702Z",
+ "_savedAt": "2026-12-01T15:07:57.220Z",
  "cities": [
   {
    "id": "0joobpf",
@@ -218,15 +218,6 @@
        "disc": false
       },
       {
-       "uid": "c90bgc3",
-       "type": "brewery",
-       "r": 1,
-       "c": 4,
-       "w": 1,
-       "h": 1,
-       "disc": false
-      },
-      {
        "uid": "x37l5y2",
        "type": "house",
        "r": 5,
@@ -279,14 +270,23 @@
        "w": 1,
        "h": 1,
        "disc": false
+      },
+      {
+       "uid": "zmqluyg",
+       "type": "brewery",
+       "r": 1,
+       "c": 4,
+       "w": 1,
+       "h": 1,
+       "disc": false
       }
      ],
      "overlays": [
       {
-       "uid": "odn12xi",
+       "uid": "j4smzh8",
        "type": "cistern",
        "r": 1,
-       "c": 4
+       "c": 5
       }
      ]
     },
@@ -549,15 +549,6 @@
        "disc": false
       },
       {
-       "uid": "g62w2y1",
-       "type": "house",
-       "r": 2,
-       "c": 3,
-       "w": 1,
-       "h": 1,
-       "disc": false
-      },
-      {
        "uid": "t3002bn",
        "type": "tavern",
        "r": 2,
@@ -597,6 +588,24 @@
        "uid": "cxu79vo",
        "type": "house",
        "r": 0,
+       "c": 1,
+       "w": 1,
+       "h": 1,
+       "disc": false
+      },
+      {
+       "uid": "hk5sdxu",
+       "type": "house",
+       "r": 2,
+       "c": 3,
+       "w": 1,
+       "h": 1,
+       "disc": false
+      },
+      {
+       "uid": "a4338g0",
+       "type": "house",
+       "r": 2,
        "c": 1,
        "w": 1,
        "h": 1,
@@ -678,7 +687,7 @@
    "id": "fwa3aa9",
    "name": "Varnhold",
    "terrain": "Plains",
-   "cd": 1,
+   "cd": 0,
    "mi": {
     "vh01tmp_minor0": {
      "name": "Headband of Alluring Charisma +2 (4000 gp)",
@@ -2012,7 +2021,7 @@
   ],
   "turn": {
    "y": 1,
-   "m": 1
+   "m": 2
   },
   "evLast": 0,
   "held": -1,
@@ -2031,6 +2040,11 @@
     "y": 1,
     "m": 1,
     "t": "Unrest +2 — výběr 2 BP pro osobní potřebu (1 BP = 2 000 gp)"
+   },
+   {
+    "y": 1,
+    "m": 2,
+    "t": "— Nový turn: rok 1, Calistril —"
    }
   ],
   "farms": 27,
