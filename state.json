@@ -1,5 +1,5 @@
 {
- "_savedAt": "2026-12-01T15:11:18.303Z",
+ "_savedAt": "2026-12-01T15:11:28.113Z",
  "cities": [
   {
    "id": "0joobpf",
@@ -1880,9 +1880,48 @@
      "overlays": []
     }
    ]
+  },
+  {
+   "id": "mopxfmg",
+   "name": "Město 6",
+   "terrain": "Plains",
+   "cd": 0,
+   "mi": {},
+   "districts": [
+    {
+     "borders": {
+      "n": "land",
+      "e": "land",
+      "s": "land",
+      "w": "land"
+     },
+     "wall": {
+      "n": 0,
+      "e": 0,
+      "s": 0,
+      "w": 0
+     },
+     "gate": {
+      "n": 0,
+      "e": 0,
+      "s": 0,
+      "w": 0
+     },
+     "moat": {
+      "n": 0,
+      "e": 0,
+      "s": 0,
+      "w": 0
+     },
+     "paved": 0,
+     "sewer": 0,
+     "buildings": [],
+     "overlays": []
+    }
+   ]
   }
  ],
- "cur": "3qc6jt7",
+ "cur": "mopxfmg",
  "kingdom": {
   "name": "Technologia",
   "players": "7",
