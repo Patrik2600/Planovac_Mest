@@ -1,5 +1,5 @@
 {
- "_savedAt": "2026-12-01T15:14:22.168Z",
+ "_savedAt": "2026-12-04T06:53:15.006Z",
  "cities": [
   {
    "id": "0joobpf",
@@ -425,6 +425,18 @@
     "vmotcpc_major0": {
      "name": "Bag of Holding (Type I) (2500 gp)",
      "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Bag%20of%20HoldingType%20I",
+     "roll": null,
+     "kind": ""
+    },
+    "vmotcpc_minor2": {
+     "name": "Ring of Climbing (2500 gp)",
+     "url": "https://www.aonprd.com/MagicRingsDisplay.aspx?FinalName=Ring%20of%20Climbing",
+     "roll": null,
+     "kind": ""
+    },
+    "vmotcpc_medium1": {
+     "name": "Figurine of Wondrous Power (Silver Raven) (6000 gp)",
+     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Figurine%20of%20Wondrous%20PowerSilver%20Raven",
      "roll": null,
      "kind": ""
     }
