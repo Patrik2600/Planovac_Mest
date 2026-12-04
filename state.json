@@ -1,67 +1,12 @@
 {
- "_savedAt": "2026-12-04T06:53:15.006Z",
+ "_savedAt": "2026-12-04T06:54:20.238Z",
  "cities": [
   {
    "id": "0joobpf",
    "name": "Techiov",
    "terrain": "Plains",
    "cd": 0,
-   "mi": {
-    "njho5zm_minor0": {
-     "name": "Belt of Incredible Dexterity +2 (4000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Belt%20of%20Incredible%20Dexterity2",
-     "roll": null,
-     "kind": ""
-    },
-    "njho5zm_minor1": {
-     "name": "Feather Token (Anchor) (50 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Feather%20TokenAnchor",
-     "roll": null,
-     "kind": ""
-    },
-    "njho5zm_minor2": {
-     "name": "Periapt of Health (7500 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Periapt%20of%20Health",
-     "roll": null,
-     "kind": ""
-    },
-    "njho5zm_minor3": {
-     "name": "Feather Token (Anchor) (50 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Feather%20TokenAnchor",
-     "roll": null,
-     "kind": ""
-    },
-    "g7bs0on_minor0": {
-     "name": "+2 Padded Armor (4005 gp)",
-     "url": "https://www.aonprd.com/MagicArmor.aspx",
-     "roll": null,
-     "kind": ""
-    },
-    "g7bs0on_minor1": {
-     "name": "+1 Full Plate (2500 gp)",
-     "url": "https://www.aonprd.com/MagicArmor.aspx",
-     "roll": null,
-     "kind": ""
-    },
-    "njho5zm_medium0": {
-     "name": "Robe of Useful Items (9000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Robe%20of%20Useful%20Items",
-     "roll": null,
-     "kind": ""
-    },
-    "njho5zm_medium1": {
-     "name": "Boots of Elvenkind (2500 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Boots%20of%20Elvenkind",
-     "roll": null,
-     "kind": ""
-    },
-    "njho5zm_major0": {
-     "name": "Figurine of Wondrous Power (Silver Raven) (6000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Figurine%20of%20Wondrous%20PowerSilver%20Raven",
-     "roll": null,
-     "kind": ""
-    }
-   },
+   "mi": {},
    "districts": [
     {
      "borders": {
@@ -367,80 +312,7 @@
    "name": "Rybárna",
    "terrain": "Plains",
    "cd": 0,
-   "mi": {
-    "s9ktlew_minor0": {
-     "name": "Potion of Summon Nature’s Ally II (400 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Summon%20Nature%E2%80%99s%20Ally%202",
-     "roll": null,
-     "kind": ""
-    },
-    "s9ktlew_minor1": {
-     "name": "Wand of Freedom of Movement (CL 5) (15000 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Freedom%20of%20Movement",
-     "roll": null,
-     "kind": ""
-    },
-    "vmotcpc_minor0": {
-     "name": "Belt of Incredible Dexterity +2 (4000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Belt%20of%20Incredible%20Dexterity2",
-     "roll": null,
-     "kind": ""
-    },
-    "vmotcpc_minor1": {
-     "name": "Feather Token (Anchor) (50 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Feather%20TokenAnchor",
-     "roll": null,
-     "kind": ""
-    },
-    "ycsmnlr_minor0": {
-     "name": "Rope of Climbing (3000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Rope%20of%20Climbing",
-     "roll": null,
-     "kind": ""
-    },
-    "ycsmnlr_minor1": {
-     "name": "Feather Token (Fan) (200 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Feather%20TokenFan",
-     "roll": null,
-     "kind": ""
-    },
-    "s9ktlew_medium0": {
-     "name": "Wand of Mount (CL 2) (1500 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Mount",
-     "roll": null,
-     "kind": ""
-    },
-    "vmotcpc_medium0": {
-     "name": "Everburning Lantern (3000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Everburning%20Lantern",
-     "roll": null,
-     "kind": ""
-    },
-    "s9ktlew_major0": {
-     "name": "Wand of Owl’s Wisdom (CL 2) (3000 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Owl%E2%80%99s%20Wisdom",
-     "roll": null,
-     "kind": ""
-    },
-    "vmotcpc_major0": {
-     "name": "Bag of Holding (Type I) (2500 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Bag%20of%20HoldingType%20I",
-     "roll": null,
-     "kind": ""
-    },
-    "vmotcpc_minor2": {
-     "name": "Ring of Climbing (2500 gp)",
-     "url": "https://www.aonprd.com/MagicRingsDisplay.aspx?FinalName=Ring%20of%20Climbing",
-     "roll": null,
-     "kind": ""
-    },
-    "vmotcpc_medium1": {
-     "name": "Figurine of Wondrous Power (Silver Raven) (6000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Figurine%20of%20Wondrous%20PowerSilver%20Raven",
-     "roll": null,
-     "kind": ""
-    }
-   },
+   "mi": {},
    "districts": [
     {
      "borders": {
@@ -700,44 +572,7 @@
    "name": "Varnhold",
    "terrain": "Plains",
    "cd": 1,
-   "mi": {
-    "vh01tmp_minor0": {
-     "name": "Headband of Alluring Charisma +2 (4000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Headband%20of%20Alluring%20Charisma2",
-     "roll": null,
-     "kind": ""
-    },
-    "vh01tmp_minor1": {
-     "name": "Potion of Sleep (50 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Sleep",
-     "roll": null,
-     "kind": ""
-    },
-    "hjne1oz_minor0": {
-     "name": "Wand of Invisibility (CL 4) (6000 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Invisibility",
-     "roll": null,
-     "kind": ""
-    },
-    "5b8hwp8_minor0": {
-     "name": "Feather Token (Fan) (200 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Feather%20TokenFan",
-     "roll": null,
-     "kind": ""
-    },
-    "snfwmy6_minor0": {
-     "name": "+2 Buckler (4015 gp)",
-     "url": "https://www.aonprd.com/MagicArmor.aspx",
-     "roll": null,
-     "kind": ""
-    },
-    "snfwmy6_minor1": {
-     "name": "Scroll of Touch of Idiocy (CL 4) (200 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Touch%20of%20Idiocy",
-     "roll": null,
-     "kind": ""
-    }
-   },
+   "mi": {},
    "districts": [
     {
      "borders": {
@@ -1285,170 +1120,7 @@
    "name": "Ellenmar",
    "terrain": "Forest",
    "cd": 0,
-   "mi": {
-    "4aps6f4_medium0": {
-     "name": "Pearl of Power (4th) (16000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Pearl%20of%20Power4th",
-     "roll": null,
-     "kind": ""
-    },
-    "4aps6f4_minor1": {
-     "name": "Scroll of Heroism (CL 3) (225 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Heroism",
-     "roll": null,
-     "kind": ""
-    },
-    "4aps6f4_minor2": {
-     "name": "Belt of Incredible Dexterity +2 (4000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Belt%20of%20Incredible%20Dexterity2",
-     "roll": null,
-     "kind": ""
-    },
-    "b2gwcwz_minor0": {
-     "name": "Potion of Fireball (900 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Fireball",
-     "roll": null,
-     "kind": ""
-    },
-    "b2gwcwz_minor1": {
-     "name": "Wand of Remove Fear (CL 3) (2250 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Remove%20Fear",
-     "roll": null,
-     "kind": ""
-    },
-    "b2gwcwz_minor2": {
-     "name": "Scroll of Fly (CL 4) (300 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Fly",
-     "roll": null,
-     "kind": ""
-    },
-    "i7rs5a6_minor0": {
-     "name": "Scroll of Rope Trick (CL 5) (250 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Rope%20Trick",
-     "roll": null,
-     "kind": ""
-    },
-    "i7rs5a6_minor1": {
-     "name": "Scroll of Mirror Image (CL 5) (250 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Mirror%20Image",
-     "roll": null,
-     "kind": ""
-    },
-    "i7rs5a6_minor2": {
-     "name": "Scroll of Mage Hand (25 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Mage%20Hand",
-     "roll": null,
-     "kind": ""
-    },
-    "i7rs5a6_minor3": {
-     "name": "Feather Token (Fan) (200 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Feather%20TokenFan",
-     "roll": null,
-     "kind": ""
-    },
-    "9xfzvzn_minor0": {
-     "name": "Potion of Hide from Undead (50 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Hide%20from%20Undead",
-     "roll": null,
-     "kind": ""
-    },
-    "uxgka3k_minor0": {
-     "name": "Potion of Slow (750 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Slow",
-     "roll": null,
-     "kind": ""
-    },
-    "i6szl4s_minor0": {
-     "name": "Wand of Chill Touch (CL 1) (750 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Chill%20Touch",
-     "roll": null,
-     "kind": ""
-    },
-    "h8chcrg_minor0": {
-     "name": "Wand of Dimension Door (CL 4) (12000 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Dimension%20Door",
-     "roll": null,
-     "kind": ""
-    },
-    "h8chcrg_minor1": {
-     "name": "Wand of Daze (375 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Daze",
-     "roll": null,
-     "kind": ""
-    },
-    "wq0oe41_minor0": {
-     "name": "Elixir of Hiding (250 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Elixir%20of%20Hiding",
-     "roll": null,
-     "kind": ""
-    },
-    "wq0oe41_minor1": {
-     "name": "Bracers of Armor +2 (4000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Bracers%20of%20Armor2",
-     "roll": null,
-     "kind": ""
-    },
-    "wq0oe41_minor2": {
-     "name": "Feather Token (Fan) (200 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Feather%20TokenFan",
-     "roll": null,
-     "kind": ""
-    },
-    "wq0oe41_minor3": {
-     "name": "Everburning Lantern (3000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Everburning%20Lantern",
-     "roll": null,
-     "kind": ""
-    },
-    "b2gwcwz_medium0": {
-     "name": "Potion of Fox’s Cunning (200 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Fox%E2%80%99s%20Cunning",
-     "roll": null,
-     "kind": ""
-    },
-    "b2gwcwz_medium1": {
-     "name": "Scroll of Fly (CL 6) (450 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Fly",
-     "roll": null,
-     "kind": ""
-    },
-    "i7rs5a6_medium0": {
-     "name": "Elixir of Love (300 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Elixir%20of%20Love",
-     "roll": null,
-     "kind": ""
-    },
-    "i7rs5a6_medium1": {
-     "name": "Bracers of Armor +3 (9000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Bracers%20of%20Armor3",
-     "roll": null,
-     "kind": ""
-    },
-    "wq0oe41_medium0": {
-     "name": "Cloak of Elvenkind (2500 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Cloak%20of%20Elvenkind",
-     "roll": null,
-     "kind": ""
-    },
-    "wq0oe41_medium1": {
-     "name": "Glove of Storing (10000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Glove%20of%20Storing",
-     "roll": null,
-     "kind": ""
-    },
-    "wq0oe41_major0": {
-     "name": "Figurine of Wondrous Power (Silver Raven) (6000 gp)",
-     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Figurine%20of%20Wondrous%20PowerSilver%20Raven",
-     "roll": null,
-     "kind": ""
-    },
-    "4aps6f4_minor0": {
-     "name": "Potion of Silent Image (150 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Silent%20Image",
-     "roll": null,
-     "kind": ""
-    }
-   },
+   "mi": {},
    "districts": [
     {
      "borders": {
@@ -1749,26 +1421,7 @@
    "name": "Basgiat",
    "terrain": "Mountains",
    "cd": 0,
-   "mi": {
-    "gtyxyn1_minor0": {
-     "name": "Lance (+1 weapon) (2010 gp)",
-     "url": "https://www.aonprd.com/MagicWeapons.aspx",
-     "roll": null,
-     "kind": ""
-    },
-    "gtyxyn1_medium0": {
-     "name": "+5 Chainmail (25150 gp)",
-     "url": "https://www.aonprd.com/MagicArmor.aspx",
-     "roll": null,
-     "kind": ""
-    },
-    "b2sl12c_minor0": {
-     "name": "Potion of Dispel Magic (600 gp)",
-     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Dispel%20Magic",
-     "roll": null,
-     "kind": ""
-    }
-   },
+   "mi": {},
    "districts": [
     {
      "borders": {
@@ -2007,12 +1660,297 @@
   },
   "trade": [],
   "notes": "Pokladna 226 951 Gp",
-  "soldBP": 2,
+  "soldBP": 246,
   "incomeBP": 0,
   "bought": 0,
   "sold": [
    {
     "n": "Headband of Inspired Wisdom +2 (4000 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Figurine of Wondrous Power (Silver Raven) (6000 gp)",
+    "tier": "major",
+    "bp": 15
+   },
+   {
+    "n": "Wand of Owl’s Wisdom (CL 2) (3000 gp)",
+    "tier": "major",
+    "bp": 15
+   },
+   {
+    "n": "Bag of Holding (Type I) (2500 gp)",
+    "tier": "major",
+    "bp": 15
+   },
+   {
+    "n": "Figurine of Wondrous Power (Silver Raven) (6000 gp)",
+    "tier": "major",
+    "bp": 15
+   },
+   {
+    "n": "+5 Chainmail (25150 gp)",
+    "tier": "medium",
+    "bp": 8
+   },
+   {
+    "n": "Glove of Storing (10000 gp)",
+    "tier": "medium",
+    "bp": 8
+   },
+   {
+    "n": "Cloak of Elvenkind (2500 gp)",
+    "tier": "medium",
+    "bp": 8
+   },
+   {
+    "n": "Bracers of Armor +3 (9000 gp)",
+    "tier": "medium",
+    "bp": 8
+   },
+   {
+    "n": "Elixir of Love (300 gp)",
+    "tier": "medium",
+    "bp": 8
+   },
+   {
+    "n": "Scroll of Fly (CL 6) (450 gp)",
+    "tier": "medium",
+    "bp": 8
+   },
+   {
+    "n": "Potion of Fox’s Cunning (200 gp)",
+    "tier": "medium",
+    "bp": 8
+   },
+   {
+    "n": "Pearl of Power (4th) (16000 gp)",
+    "tier": "medium",
+    "bp": 8
+   },
+   {
+    "n": "Figurine of Wondrous Power (Silver Raven) (6000 gp)",
+    "tier": "medium",
+    "bp": 8
+   },
+   {
+    "n": "Everburning Lantern (3000 gp)",
+    "tier": "medium",
+    "bp": 8
+   },
+   {
+    "n": "Wand of Mount (CL 2) (1500 gp)",
+    "tier": "medium",
+    "bp": 8
+   },
+   {
+    "n": "Boots of Elvenkind (2500 gp)",
+    "tier": "medium",
+    "bp": 8
+   },
+   {
+    "n": "Robe of Useful Items (9000 gp)",
+    "tier": "medium",
+    "bp": 8
+   },
+   {
+    "n": "Potion of Dispel Magic (600 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Lance (+1 weapon) (2010 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Everburning Lantern (3000 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Feather Token (Fan) (200 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Bracers of Armor +2 (4000 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Elixir of Hiding (250 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Wand of Daze (375 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Wand of Dimension Door (CL 4) (12000 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Wand of Chill Touch (CL 1) (750 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Potion of Slow (750 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Potion of Hide from Undead (50 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Feather Token (Fan) (200 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Scroll of Mage Hand (25 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Scroll of Mirror Image (CL 5) (250 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Scroll of Rope Trick (CL 5) (250 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Scroll of Fly (CL 4) (300 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Wand of Remove Fear (CL 3) (2250 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Potion of Fireball (900 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Belt of Incredible Dexterity +2 (4000 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Scroll of Heroism (CL 3) (225 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Potion of Silent Image (150 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Scroll of Touch of Idiocy (CL 4) (200 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "+2 Buckler (4015 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Feather Token (Fan) (200 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Wand of Invisibility (CL 4) (6000 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Potion of Sleep (50 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Headband of Alluring Charisma +2 (4000 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Feather Token (Fan) (200 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Rope of Climbing (3000 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Ring of Climbing (2500 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Feather Token (Anchor) (50 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Belt of Incredible Dexterity +2 (4000 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Wand of Freedom of Movement (CL 5) (15000 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Potion of Summon Nature’s Ally II (400 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "+1 Full Plate (2500 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "+2 Padded Armor (4005 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Feather Token (Anchor) (50 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Periapt of Health (7500 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Feather Token (Anchor) (50 gp)",
+    "tier": "minor",
+    "bp": 2
+   },
+   {
+    "n": "Belt of Incredible Dexterity +2 (4000 gp)",
     "tier": "minor",
     "bp": 2
    }
