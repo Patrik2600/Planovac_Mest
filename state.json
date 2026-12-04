@@ -1,12 +1,67 @@
 {
- "_savedAt": "2026-12-04T06:54:42.328Z",
+ "_savedAt": "2026-12-04T06:54:48.559Z",
  "cities": [
   {
    "id": "0joobpf",
    "name": "Techiov",
    "terrain": "Plains",
    "cd": 0,
-   "mi": {},
+   "mi": {
+    "njho5zm_minor0": {
+     "name": "Scroll of Prestidigitation (75 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Prestidigitation",
+     "roll": null,
+     "kind": ""
+    },
+    "njho5zm_minor1": {
+     "name": "+1 Studded Leather (1025 gp)",
+     "url": "https://www.aonprd.com/MagicArmor.aspx",
+     "roll": null,
+     "kind": ""
+    },
+    "njho5zm_minor2": {
+     "name": "Scroll of Owl’s Wisdom (CL 4) (200 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Owl%E2%80%99s%20Wisdom",
+     "roll": null,
+     "kind": ""
+    },
+    "njho5zm_minor3": {
+     "name": "Potion of Touch of Idiocy (300 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Touch%20of%20Idiocy",
+     "roll": null,
+     "kind": ""
+    },
+    "g7bs0on_minor0": {
+     "name": "Dagger (+1 weapon) (2002 gp)",
+     "url": "https://www.aonprd.com/MagicWeapons.aspx",
+     "roll": null,
+     "kind": ""
+    },
+    "g7bs0on_minor1": {
+     "name": "Scroll of Gentle Repose (CL 3) (75 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Gentle%20Repose",
+     "roll": null,
+     "kind": ""
+    },
+    "njho5zm_medium0": {
+     "name": "Warhammer (+3 weapon) (18012 gp)",
+     "url": "https://www.aonprd.com/MagicWeapons.aspx",
+     "roll": null,
+     "kind": ""
+    },
+    "njho5zm_medium1": {
+     "name": "Potion of Gust of Wind (200 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Gust%20of%20Wind",
+     "roll": null,
+     "kind": ""
+    },
+    "njho5zm_major0": {
+     "name": "Sickle (+5 weapon) (50006 gp)",
+     "url": "https://www.aonprd.com/MagicWeapons.aspx",
+     "roll": null,
+     "kind": ""
+    }
+   },
    "districts": [
     {
      "borders": {
@@ -312,7 +367,80 @@
    "name": "Rybárna",
    "terrain": "Plains",
    "cd": 0,
-   "mi": {},
+   "mi": {
+    "s9ktlew_minor0": {
+     "name": "Scroll of Remove Fear (CL 4) (50 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Remove%20Fear",
+     "roll": null,
+     "kind": ""
+    },
+    "s9ktlew_minor1": {
+     "name": "Wand of Rope Trick (CL 4) (6000 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Rope%20Trick",
+     "roll": null,
+     "kind": ""
+    },
+    "vmotcpc_minor0": {
+     "name": "Scroll of Summon Monster I (CL 1) (25 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Summon%20Monster%201",
+     "roll": null,
+     "kind": ""
+    },
+    "vmotcpc_minor1": {
+     "name": "Wand of Hypnotic Pattern (CL 3) (4500 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Hypnotic%20Pattern",
+     "roll": null,
+     "kind": ""
+    },
+    "vmotcpc_minor2": {
+     "name": "Potion of Eagle’s Splendor (300 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Eagle%E2%80%99s%20Splendor",
+     "roll": null,
+     "kind": ""
+    },
+    "ycsmnlr_minor0": {
+     "name": "Potion of Hide from Undead (200 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Hide%20from%20Undead",
+     "roll": null,
+     "kind": ""
+    },
+    "ycsmnlr_minor1": {
+     "name": "+2 Tower Shield (4030 gp)",
+     "url": "https://www.aonprd.com/MagicArmor.aspx",
+     "roll": null,
+     "kind": ""
+    },
+    "s9ktlew_medium0": {
+     "name": "Scroll of Stoneskin (CL 4) (400 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Stoneskin",
+     "roll": null,
+     "kind": ""
+    },
+    "vmotcpc_medium0": {
+     "name": "Scroll of Magic Circle against Evil (CL 6) (450 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Magic%20Circle%20against%20Evil",
+     "roll": null,
+     "kind": ""
+    },
+    "vmotcpc_medium1": {
+     "name": "Scroll of Secret Chest (CL 6) (750 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Secret%20Chest",
+     "roll": null,
+     "kind": ""
+    },
+    "s9ktlew_major0": {
+     "name": "Ring of Invisibility (20000 gp)",
+     "url": "https://www.aonprd.com/MagicRingsDisplay.aspx?FinalName=Ring%20of%20Invisibility",
+     "roll": null,
+     "kind": ""
+    },
+    "vmotcpc_major0": {
+     "name": "+2 Scale Mail (4050 gp)",
+     "url": "https://www.aonprd.com/MagicArmor.aspx",
+     "roll": null,
+     "kind": ""
+    }
+   },
    "districts": [
     {
      "borders": {
@@ -572,7 +700,44 @@
    "name": "Varnhold",
    "terrain": "Plains",
    "cd": 1,
-   "mi": {},
+   "mi": {
+    "vh01tmp_minor0": {
+     "name": "Wand of Protection from Arrows (CL 4) (6000 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Protection%20from%20Arrows",
+     "roll": null,
+     "kind": ""
+    },
+    "vh01tmp_minor1": {
+     "name": "Wand of Obscuring Mist (CL 2) (1500 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Obscuring%20Mist",
+     "roll": null,
+     "kind": ""
+    },
+    "hjne1oz_minor0": {
+     "name": "Potion of Command (150 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Command",
+     "roll": null,
+     "kind": ""
+    },
+    "5b8hwp8_minor0": {
+     "name": "Universal Solvent (50 gp)",
+     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Universal%20Solvent",
+     "roll": null,
+     "kind": ""
+    },
+    "snfwmy6_minor0": {
+     "name": "+2 Chain Shirt (4100 gp)",
+     "url": "https://www.aonprd.com/MagicArmor.aspx",
+     "roll": null,
+     "kind": ""
+    },
+    "snfwmy6_minor1": {
+     "name": "Scroll of Slow (CL 6) (450 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Slow",
+     "roll": null,
+     "kind": ""
+    }
+   },
    "districts": [
     {
      "borders": {
@@ -1120,7 +1285,170 @@
    "name": "Ellenmar",
    "terrain": "Forest",
    "cd": 0,
-   "mi": {},
+   "mi": {
+    "4aps6f4_minor0": {
+     "name": "Belt of Mighty Constitution +2 (4000 gp)",
+     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Belt%20of%20Mighty%20Constitution2",
+     "roll": null,
+     "kind": ""
+    },
+    "4aps6f4_minor1": {
+     "name": "Universal Solvent (50 gp)",
+     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Universal%20Solvent",
+     "roll": null,
+     "kind": ""
+    },
+    "4aps6f4_minor2": {
+     "name": "Potion of Disguise Self (150 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Disguise%20Self",
+     "roll": null,
+     "kind": ""
+    },
+    "b2gwcwz_minor0": {
+     "name": "Scroll of Remove Disease (CL 4) (150 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Remove%20Disease",
+     "roll": null,
+     "kind": ""
+    },
+    "b2gwcwz_minor1": {
+     "name": "+2 Half-Plate (4600 gp)",
+     "url": "https://www.aonprd.com/MagicArmor.aspx",
+     "roll": null,
+     "kind": ""
+    },
+    "b2gwcwz_minor2": {
+     "name": "Elixir of Hiding (250 gp)",
+     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Elixir%20of%20Hiding",
+     "roll": null,
+     "kind": ""
+    },
+    "i7rs5a6_minor0": {
+     "name": "Scroll of Light (25 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Light",
+     "roll": null,
+     "kind": ""
+    },
+    "i7rs5a6_minor1": {
+     "name": "Scroll of Bull’s Strength (CL 2) (100 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Bull%E2%80%99s%20Strength",
+     "roll": null,
+     "kind": ""
+    },
+    "i7rs5a6_minor2": {
+     "name": "Scroll of Fly (CL 3) (225 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Fly",
+     "roll": null,
+     "kind": ""
+    },
+    "i7rs5a6_minor3": {
+     "name": "Scroll of Bless (CL 4) (50 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Bless",
+     "roll": null,
+     "kind": ""
+    },
+    "9xfzvzn_minor0": {
+     "name": "Wand of Read Magic (375 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Read%20Magic",
+     "roll": null,
+     "kind": ""
+    },
+    "uxgka3k_minor0": {
+     "name": "Ring of Protection +1 (2000 gp)",
+     "url": "https://www.aonprd.com/MagicRingsDisplay.aspx?FinalName=Ring%20of%20Protection1",
+     "roll": null,
+     "kind": ""
+    },
+    "i6szl4s_minor0": {
+     "name": "Bracers of Armor +2 (4000 gp)",
+     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Bracers%20of%20Armor2",
+     "roll": null,
+     "kind": ""
+    },
+    "h8chcrg_minor0": {
+     "name": "Wand of Disguise Self (CL 2) (1500 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Disguise%20Self",
+     "roll": null,
+     "kind": ""
+    },
+    "h8chcrg_minor1": {
+     "name": "Scroll of Mage Hand (75 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Mage%20Hand",
+     "roll": null,
+     "kind": ""
+    },
+    "wq0oe41_minor0": {
+     "name": "Potion of Goodberry (200 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Goodberry",
+     "roll": null,
+     "kind": ""
+    },
+    "wq0oe41_minor1": {
+     "name": "Wand of Restoration (CL 4) (12000 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Restoration",
+     "roll": null,
+     "kind": ""
+    },
+    "wq0oe41_minor2": {
+     "name": "+1 Full Plate (2500 gp)",
+     "url": "https://www.aonprd.com/MagicArmor.aspx",
+     "roll": null,
+     "kind": ""
+    },
+    "wq0oe41_minor3": {
+     "name": "Scroll of Nondetection (CL 6) (450 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Nondetection",
+     "roll": null,
+     "kind": ""
+    },
+    "4aps6f4_medium0": {
+     "name": "Bag of Holding (Type III) (7400 gp)",
+     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Bag%20of%20HoldingType%20III",
+     "roll": null,
+     "kind": ""
+    },
+    "b2gwcwz_medium0": {
+     "name": "Scroll of Fear (CL 5) (500 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Fear",
+     "roll": null,
+     "kind": ""
+    },
+    "b2gwcwz_medium1": {
+     "name": "Immovable Rod (5000 gp)",
+     "url": "https://www.aonprd.com/MagicWondrous.aspx",
+     "roll": null,
+     "kind": ""
+    },
+    "i7rs5a6_medium0": {
+     "name": "Hat of Disguise (1800 gp)",
+     "url": "https://www.aonprd.com/MagicWondrousDisplay.aspx?FinalName=Hat%20of%20Disguise",
+     "roll": null,
+     "kind": ""
+    },
+    "i7rs5a6_medium1": {
+     "name": "Scroll of Rope Trick (CL 2) (100 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Rope%20Trick",
+     "roll": null,
+     "kind": ""
+    },
+    "wq0oe41_medium0": {
+     "name": "Potion of Reduce Person (50 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Reduce%20Person",
+     "roll": null,
+     "kind": ""
+    },
+    "wq0oe41_medium1": {
+     "name": "Ring of Invisibility (20000 gp)",
+     "url": "https://www.aonprd.com/MagicRingsDisplay.aspx?FinalName=Ring%20of%20Invisibility",
+     "roll": null,
+     "kind": ""
+    },
+    "wq0oe41_major0": {
+     "name": "Greater Metamagic Rod of Extend Spell (24500 gp)",
+     "url": "https://www.aonprd.com/MagicRodsDisplay.aspx?FinalName=Rod%20of%20Metamagic%2C%20Extendgreater",
+     "roll": null,
+     "kind": ""
+    }
+   },
    "districts": [
     {
      "borders": {
@@ -1421,7 +1749,26 @@
    "name": "Basgiat",
    "terrain": "Mountains",
    "cd": 0,
-   "mi": {},
+   "mi": {
+    "gtyxyn1_minor0": {
+     "name": "Bastard Sword (+1 weapon) (2035 gp)",
+     "url": "https://www.aonprd.com/MagicWeapons.aspx",
+     "roll": null,
+     "kind": ""
+    },
+    "b2sl12c_minor0": {
+     "name": "Potion of Feather Fall (100 gp)",
+     "url": "https://www.aonprd.com/SpellDisplay.aspx?ItemName=Feather%20Fall",
+     "roll": null,
+     "kind": ""
+    },
+    "gtyxyn1_medium0": {
+     "name": "+2 Glamoured Full Plate (10500 gp)",
+     "url": "https://www.aonprd.com/MagicArmor.aspx",
+     "roll": null,
+     "kind": ""
+    }
+   },
    "districts": [
     {
      "borders": {
